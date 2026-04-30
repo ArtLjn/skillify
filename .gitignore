@@ -1,0 +1,31 @@
+__pycache__/
+*.pyc
+*.egg-info/
+*.egg
+.DS_Store
+*.claude
+# 虚拟环境
+.venv/
+venv/
+
+# 构建产物
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude Code
+.claude/
+.githooks/
+
+_example/.env
+
+# SQLite 数据库文件
+*.db
+
+docs/smarthome-agent-spec
+skills_backup
