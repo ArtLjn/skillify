@@ -1,10 +1,12 @@
 <p align="center">
-  <img src="docs/banner.png" alt="skillify" width="100%">
+  <img src="https://raw.githubusercontent.com/ArtLjn/skillify/main/docs/banner.png" alt="skillify" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/python-3.10+-blue?style=flat-square" alt="Python 3.10+">
-  <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT License">
+  <a href="https://pypi.org/project/skillify/"><img src="https://img.shields.io/pypi/v/skillify?style=flat-square&logo=pypi&logoColor=white" alt="PyPI"></a>
+  <a href="https://pypi.org/project/skillify/"><img src="https://img.shields.io/pypi/pyversions/skillify?style=flat-square&logo=python&logoColor=white" alt="Python Version"></a>
+  <a href="https://pypi.org/project/skillify/"><img src="https://img.shields.io/pypi/dm/skillify?style=flat-square&logo=pypi&logoColor=white&label=downloads" alt="PyPI Downloads"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/ArtLjn/skillify?style=flat-square" alt="MIT License"></a>
   <img src="https://img.shields.io/badge/zero-LLM__dependency-orange?style=flat-square" alt="Zero LLM Dependency">
 </p>
 
@@ -36,16 +38,28 @@ skillify 把这些能力封装为一个独立 SDK，**不绑定任何 LLM 提供
 
 ## 安装
 
+[![PyPI](https://img.shields.io/pypi/v/skillify?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/skillify/)
+[![Python](https://img.shields.io/pypi/pyversions/skillify?style=flat-square&logo=python&logoColor=white)](https://pypi.org/project/skillify/)
+
 ```bash
 pip install skillify
 ```
 
-或从源码安装：
+核心包仅依赖 `pyyaml`，不绑定任何 LLM 提供商。
+
+或从源码安装（开发模式）：
 
 ```bash
 git clone https://github.com/ArtLjn/skillify.git
 cd skillify
 pip install -e .
+```
+
+验证安装：
+
+```bash
+python -c "import skillify; print(skillify.__version__)"
+# 0.1.0
 ```
 
 ## 快速开始
