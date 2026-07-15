@@ -5,8 +5,7 @@
 <p align="center">
   <a href="https://pypi.org/project/skillify/"><img src="https://img.shields.io/pypi/v/skillify?style=flat-square&logo=pypi&logoColor=white" alt="PyPI"></a>
   <a href="https://pypi.org/project/skillify/"><img src="https://img.shields.io/pypi/pyversions/skillify?style=flat-square&logo=python&logoColor=white" alt="Python Version"></a>
-  <a href="https://pypi.org/project/skillify/"><img src="https://img.shields.io/pypi/dm/skillify?style=flat-square&logo=pypi&logoColor=white&label=downloads" alt="PyPI Downloads"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/ArtLjn/skillify?style=flat-square" alt="MIT License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/pypi/l/skillify?style=flat-square" alt="MIT License"></a>
   <img src="https://img.shields.io/badge/zero-LLM__dependency-orange?style=flat-square" alt="Zero LLM Dependency">
 </p>
 
@@ -37,9 +36,6 @@ skillify 把这些能力封装为一个独立 SDK，**不绑定任何 LLM 提供
 | **配置驱动** | Markdown / YAML / JSON 三种格式，写配置即定义 Skill |
 
 ## 安装
-
-[![PyPI](https://img.shields.io/pypi/v/skillify?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/skillify/)
-[![Python](https://img.shields.io/pypi/pyversions/skillify?style=flat-square&logo=python&logoColor=white)](https://pypi.org/project/skillify/)
 
 ```bash
 pip install skillify
